@@ -1,0 +1,232 @@
+[
+ [
+  "Karpathy · B 站双语",
+  "如何使用大语言模型，完整实操",
+  "https://www.bilibili.com/video/BV1X893Y8E5Y/"
+ ],
+ [
+  "How I use LLMs",
+  "Karpathy 本人演示，2 小时 11 分钟",
+  "https://www.youtube.com/watch?v=EWvNQjAaOHw"
+ ],
+ [
+  "Karpathy · X 中文帖",
+  "找回中文圈转发的版本",
+  "https://x.com/huxlab/status/2133099976179990592"
+ ],
+ [
+  "The Prompting Playbook",
+  "23:29 从排班题开始构建 Agent",
+  "https://www.youtube.com/watch?v=G2B0YWuJUgI&t=1409s"
+ ],
+ [
+  "Margot 的验证循环",
+  "29:41 生成排班、检查冲突、定向修复",
+  "https://www.youtube.com/watch?v=G2B0YWuJUgI&t=1781s"
+ ],
+ [
+  "Anthropic · X 短版",
+  "中文转发线索，文案可能夸大",
+  "https://x.com/huxlab/status/2117087238526038392"
+ ],
+ [
+  "Anthropic · X 长版",
+  "半小时演讲的中文转发线索",
+  "https://x.com/huxlab/status/2116793370647679402"
+ ],
+ [
+  "Anthropic · 费马大定理",
+  "02:27 看 1,000 个智能体怎样分工",
+  "https://www.youtube.com/watch?v=wrfbI5eyLAI&t=147s"
+ ],
+ [
+  "Cursor · FastRender",
+  "06:32 看运行中的浏览器开发调度终端",
+  "https://www.youtube.com/watch?v=bKrAcTf2pL4&t=392s"
+ ],
+ [
+  "Noam Brown 访谈",
+  "前 15 分钟看 OpenAI 万人协作与成本",
+  "https://www.youtube.com/watch?v=6AgOfiZOWiY"
+ ],
+ [
+  "Third Moment Research",
+  "二手讲解，长时间研究与任务监督",
+  "https://www.youtube.com/watch?v=cXNKBqXQwd8"
+ ],
+ [
+  "Imbue · mngr",
+  "演示本地及云端批量管理智能体",
+  "https://www.youtube.com/watch?v=0BmBs6MPCbw"
+ ],
+ [
+  "Google · Race Condition",
+  "03:17 看马拉松模拟系统的四层架构",
+  "https://www.youtube.com/watch?v=WSIzaih2vq4&t=197s"
+ ],
+ [
+  "Google · 减少模型调用",
+  "何时用确定性代码代替模型推理",
+  "https://www.youtube.com/watch?v=Fzd0BWMH65s"
+ ],
+ [
+  "CAMEL · OASIS",
+  "百万模拟用户按概率激活，非同时推理",
+  "https://www.youtube.com/watch?v=wjLHrdZ1Smk"
+ ],
+ [
+  "Altera · Project Sid",
+  "千人实验有卡顿，主要分析采用 500 个角色",
+  "https://www.youtube.com/watch?v=3DJ21BeoeoY"
+ ],
+ [
+  "Anthropic · 硬件报告",
+  "从元器件选型到 PCB、外壳和固件",
+  "https://www.anthropic.com/research/claude-electronics-design"
+ ],
+ [
+  "Anthropic · 千人协作",
+  "数据库表、任务树与动态调度回放",
+  "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/"
+ ],
+ [
+  "Anthropic · Rust 迁移",
+  "沙盒验证、生产流量对照、经验记录",
+  "https://www.anthropic.com/research/migrating-api-to-rust"
+ ],
+ [
+  "OpenAI · 芯片设计",
+  "模型提出的电路优化与硅片验证",
+  "https://openai.com/index/advancing-chip-design-with-our-models/"
+ ],
+ [
+  "OpenAI · 流体力学",
+  "纳维–斯托克斯方程研究过程与验证",
+  "https://openai.com/index/navier-stokes-solution/"
+ ],
+ [
+  "Third Moment · 原始案例",
+  "回测优化与未完成任务的处理",
+  "https://openai.com/index/third-moment-research/"
+ ],
+ [
+  "DeepMind · 量子算法",
+  "多团队竞争、交换结果与形式化验证",
+  "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+ ],
+ [
+  "Epoch AI · 独立评测",
+  "用真实工作任务检验研究质量",
+  "https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work"
+ ],
+ [
+  "GPT-6.3 Astra",
+  "持续工作模式与音视频理解",
+  "https://openai.com/index/introducing-gpt-6-3-astra/"
+ ],
+ [
+  "Claude Fable 5.2",
+  "数学、科研、硬件与编程案例",
+  "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+ ],
+ [
+  "Gemini Decision 2",
+  "多模态材料的批量评价和分类",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+ ],
+ [
+  "GLM-5.4",
+  "模型内部的 Loop Transformer 循环计算",
+  "https://z.ai/blog/glm-5.4"
+ ],
+ [
+  "Genie 4",
+  "实时交互世界模型",
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+ ],
+ [
+  "Gemini Robotics 2.5",
+  "机器人精细操作与现场试验",
+  "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+ ],
+ [
+  "Skydive",
+  "语音操控电脑的演示",
+  "https://openai.com/index/meet-skydive/"
+ ],
+ [
+  "FastRender · GitHub",
+  "浏览器引擎源码，未含完整调度系统",
+  "https://github.com/wilsonzlin/fastrender"
+ ],
+ [
+  "Race Condition · GitHub",
+  "调度、通信及零模型调用的基准版本",
+  "https://github.com/GoogleCloudPlatform/race-condition"
+ ],
+ [
+  "OASIS · GitHub",
+  "开源社会模拟平台",
+  "https://github.com/camel-ai/oasis"
+ ],
+ [
+  "OpenAI · Lean 证明",
+  "数学研究成果与验证文件",
+  "https://github.com/openai/NavierStokesAndEuler"
+ ],
+ [
+  "Codex 使用指南",
+  "桌面端、CLI 命令行、IDE 插件与云端",
+  "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+ ],
+ [
+  "Responses API",
+  "多智能体并行、任务分派和结果汇总",
+  "https://developers.openai.com/api/docs/guides/responses-multi-agent"
+ ],
+ [
+  "Agents API",
+  "配置子智能体与并发数，API 单独计费",
+  "https://developers.openai.com/api/docs/guides/agents-api/multi-agent"
+ ],
+ [
+  "Cursor · 技术报告",
+  "长期运行的规划者与执行者如何协作",
+  "https://cursor.com/blog/scaling-agents"
+ ],
+ [
+  "Wilson Lin 访谈记录",
+  "峰值并发、分工和截图反馈",
+  "https://simonwillison.net/2026/jan/23/fastrender/"
+ ],
+ [
+  "Noam Brown 访谈记录",
+  "并行代价与对照实验",
+  "https://www.dwarkesh.com/p/noam-brown"
+ ],
+ [
+  "Claude · 排班演讲记录",
+  "29:41 生成、评价、修复",
+  "https://ulisten.ai/channels/claude/the-prompting-playbook_G2B0YWuJUgI/transcript"
+ ],
+ [
+  "Project Sid · 研究报告",
+  "区分千人尝试与 500 人分析",
+  "https://arxiv.org/html/2411.00114v1"
+ ],
+ [
+  "OASIS · 研究论文",
+  "用概率控制百万模拟角色的活跃程度",
+  "https://arxiv.org/html/2411.11581v1"
+ ],
+ [
+  "OpenAI · 账单",
+  "API 与订阅分开计费",
+  "https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform"
+ ],
+ [
+  "Claude · 伦敦场",
+  "演讲者 Margot van Laar 与会议资料",
+  "https://claude.com/code-with-claude/session/ldn-the-prompting-playbook"
+ ]
+]

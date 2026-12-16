@@ -1,0 +1,18 @@
+\documentclass[twoside]{article}
+\usepackage[paperwidth=148mm,paperheight=210mm,margin=0mm,noheadfoot]{geometry}
+\usepackage{fontspec,graphicx,xcolor}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={AI智能体自主研究Playbook——一线工程师与研究团队的七个优秀实践案例},pdfauthor={Autonomous Research Playbook},pdfdisplaydoctitle=true}
+\newfontfamily\Song{simsun.ttc}[Path=C:/Windows/Fonts/,FontIndex=0]
+\newfontfamily\Hei{simhei.ttf}[Path=C:/Windows/Fonts/]
+\newfontfamily\Latin{arialbd.ttf}[Path=C:/Windows/Fonts/]
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\unitlength}{1mm}
+\newcommand{\sheet}[1]{\noindent\begin{picture}(148,0)\put(0,-210){\includegraphics[width=148mm,height=210mm]{art/#1.pdf}}}
+\newcommand{\at}[5]{\put(#1,-#2){\makebox(0,0)[l]{\color[HTML]{#3}\fontsize{#4bp}{#4bp}\selectfont #5}}}
+\newcommand{\done}{\end{picture}\par\newpage}
+\begin{document}
+\topskip=0pt
+\input{pages.tex}
+\end{document}
